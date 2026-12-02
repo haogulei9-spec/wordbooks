@@ -1,0 +1,7 @@
+Data in this repository (`catalog.json`, `books/*.json`): **CC BY 4.0**
+  - Attribution and source list: see NOTICE.md
+  - License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Generator scripts (`tools/gen_wordbooks_tufs.py`, `tools/gen_wordbook_catalog.py`)
+ship with the RoamRead application repository and carry the same license as that
+repository's code.
