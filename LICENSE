@@ -1,7 +1,38 @@
-Data in this repository (`catalog.json`, `books/*.json`): **CC BY 4.0**
-  - Attribution and source list: see NOTICE.md
-  - License text: https://creativecommons.org/licenses/by/4.0/legalcode
+# 许可说明（按来源分条）
 
-Generator scripts (`tools/gen_wordbooks_tufs.py`, `tools/gen_wordbook_catalog.py`)
-ship with the RoamRead application repository and carry the same license as that
-repository's code.
+本仓库按「一书一文件」分发词书数据。**不同来源的数据许可不同，请按书区分，不要一律当成 CC BY 4.0。**
+完整署名与抓取方式见 `NOTICE.md`。
+
+## 1. `books/<语言>-core.json`（19 本核心词汇）
+
+- 来源：TUFS Basic Vocabulary Wordnets — https://omwn.org/tufs/
+- **许可：CC BY 4.0** — https://creativecommons.org/licenses/by/4.0/
+- 再分发要求：署名 + 注明来源 + 链接许可文本；衍生数据可用更宽或相同许可，但需保留署名。
+
+## 2. `books/en-<词表>-<语种>.json`（40 本英语词书）
+
+按语种分两种情形：
+
+- `en-*-zh` 五本（中文释义）：释义取自 RoamRead App 内置词表，随 App 分发，
+  **不适用本仓库的数据许可**，以 App 仓库的条款为准。
+- `en-*-ja` / `-ko` / `-de` / `-fr` / `-es` / `-ru` / `-pt` 三十一本（非中文释义）：
+  释义取自 English Wiktionary — https://en.wiktionary.org/
+  **许可：CC BY-SA 3.0 / GFDL 双许可** — https://creativecommons.org/licenses/by-sa/3.0/
+  再分发要求：署名 + **相同方式共享**（ShareAlike）。若你把这批数据并入自有数据集，
+  该数据集需以 CC BY-SA 3.0（或兼容的更严格许可）分发，不能改标为 CC BY 4.0 或专有许可。
+
+## 3. `books/ja-jlpt.json`（日语 JLPT 8089 词）
+
+- 来源：openjlpt — https://pypi.org/project/openjlpt/
+- **许可：CC BY-SA 4.0** — https://creativecommons.org/licenses/by-sa/4.0/
+- 再分发要求：署名 + 相同方式共享。
+
+## 4. `catalog.json` / `meta.json` / `README.md` / `NOTICE.md`
+
+这些描述性文件随其所描述的数据一并分发：涉及 CC BY-SA 数据时按 CC BY-SA 处理，
+仅涉及 TUFS 数据时按 CC BY 4.0 处理。
+
+## 5. 生成脚本
+
+`tools/*.py`（TUFS 生成、catalog 构建、维基抓取、GitHub 推送）随 RoamRead 应用仓库分发，
+采用该仓库代码的许可，不在本仓库的 CC 许可范围内。
