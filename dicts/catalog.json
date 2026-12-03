@@ -1,23 +1,1045 @@
 {
-  "schema": 1,
-  "packs": [
-    {
-      "lang": "en",
-      "label": "English",
-      "path": "dicts/dict-en-v1.db",
-      "bytes": 10125312,
-      "sha256": "ba51196dc7eff2d8751b2b5076ed016319abeafc0f666da38f0b20996d37a799",
-      "version": 1,
-      "entries": 104706
-    },
-    {
-      "lang": "ja",
-      "label": "日本語",
-      "path": "dicts/dict-ja-v1.db",
-      "bytes": 4423680,
-      "sha256": "387cbafaf97852cdbf1f1991f2264c229604ffc40ce4fdc02262e326bc9d5af1",
-      "version": 1,
-      "entries": 50775
-    }
-  ]
+ "schema": 2,
+ "packs": [
+  {
+   "lang": "en",
+   "gloss": "zh",
+   "label": "English → 中文",
+   "path": "dicts/dict-en-zh-v1.db",
+   "bytes": 3858432,
+   "sha256": "a96aa3aa6f10d1c00e098f90d5bd2b118d98fe2a5ffaccd8f61d5600be94564d",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "en",
+   "gloss": "en",
+   "label": "English → English",
+   "path": "dicts/dict-en-en-v1.db",
+   "bytes": 5050368,
+   "sha256": "7d7e485416b322e5f09dcbfb4e00e22cc94d67ac1e856f4797578052275ca7e5",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "en",
+   "gloss": "ja",
+   "label": "English → 日本語",
+   "path": "dicts/dict-en-ja-v1.db",
+   "bytes": 4530176,
+   "sha256": "e723ff9421ad1e6c044727de5c229bdb6b42e26f894a682e420614441f7abbc0",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "en",
+   "gloss": "ko",
+   "label": "English → 한국어",
+   "path": "dicts/dict-en-ko-v1.db",
+   "bytes": 4612096,
+   "sha256": "5e1df8337bc0a9b4eb9800262a1b2f46c16d30de10646b5aaabfefa79030a1e3",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "en",
+   "gloss": "fr",
+   "label": "English → Français",
+   "path": "dicts/dict-en-fr-v1.db",
+   "bytes": 4182016,
+   "sha256": "6459c3804f6ad74f2cb3af6e14485eee45a3cb9383ca726f726b63b447cd8da1",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "en",
+   "gloss": "de",
+   "label": "English → Deutsch",
+   "path": "dicts/dict-en-de-v1.db",
+   "bytes": 4329472,
+   "sha256": "074d332be81bf4dea6445657628c831af45ffe20701fc5ac2eaaa1b42be73584",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "en",
+   "gloss": "es",
+   "label": "English → Español",
+   "path": "dicts/dict-en-es-v1.db",
+   "bytes": 4231168,
+   "sha256": "debe24d95fd2e942aeebe1c90f1c995f35292d490d0bfa23b1b94635bbc50a76",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "en",
+   "gloss": "ru",
+   "label": "English → Русский",
+   "path": "dicts/dict-en-ru-v1.db",
+   "bytes": 4968448,
+   "sha256": "d3651879f4a8e2b5372bbd0caa5f4697a0e30a19c317542c6619f7ac539a4d3c",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "en",
+   "gloss": "it",
+   "label": "English → Italiano",
+   "path": "dicts/dict-en-it-v1.db",
+   "bytes": 4325376,
+   "sha256": "e95d805d1d93224ef92f4bf06edf414bcb863d12028642dcf78814c3bc37d043",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "en",
+   "gloss": "pt",
+   "label": "English → Português",
+   "path": "dicts/dict-en-pt-v1.db",
+   "bytes": 4263936,
+   "sha256": "65a58fc4c9cf468278f18929d58858dcbbb81f0c5a677c911be0287ffd1a4a42",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "en",
+   "gloss": "ar",
+   "label": "English → العربية",
+   "path": "dicts/dict-en-ar-v1.db",
+   "bytes": 4820992,
+   "sha256": "016c01af57584edac609bd3d57b56f4815a3b2dacca97e73a17aa8c38f451812",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "en",
+   "gloss": "vi",
+   "label": "English → Tiếng Việt",
+   "path": "dicts/dict-en-vi-v1.db",
+   "bytes": 4755456,
+   "sha256": "3eacd826df4553a1a02313ef524f93a5be375310ab2c66a74fd6c426e098a01c",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "en",
+   "gloss": "tr",
+   "label": "English → Türkçe",
+   "path": "dicts/dict-en-tr-v1.db",
+   "bytes": 4550656,
+   "sha256": "2bdbf237cbfed2d993976be7baf275e83d9006ca73225ca607284c5d81fc90e9",
+   "version": 1,
+   "entries": 46867
+  },
+  {
+   "lang": "ja",
+   "gloss": "zh",
+   "label": "日本語 → 中文",
+   "path": "dicts/dict-ja-zh-v1.db",
+   "bytes": 4677632,
+   "sha256": "2da67c2fd075e317255d730d7d5a1ce6cfc3786de69c41f6210cf9703ad3bc63",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ja",
+   "gloss": "en",
+   "label": "日本語 → English",
+   "path": "dicts/dict-ja-en-v1.db",
+   "bytes": 4517888,
+   "sha256": "55dec7dd8fafb7fb73f656147444b684591584d975c6bced251f42a970d8a1ba",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ja",
+   "gloss": "ja",
+   "label": "日本語 → 日本語",
+   "path": "dicts/dict-ja-ja-v1.db",
+   "bytes": 4628480,
+   "sha256": "2ac55cbceef5ca62d2133147025dfb81396755a88ef5234090b0aed551c9dedb",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ja",
+   "gloss": "ko",
+   "label": "日本語 → 한국어",
+   "path": "dicts/dict-ja-ko-v1.db",
+   "bytes": 4554752,
+   "sha256": "d0c757343e0f0eadbfb859aa7a0b2056b729b9fe9ac79a5a0ee5156d391a2f4b",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ja",
+   "gloss": "fr",
+   "label": "日本語 → Français",
+   "path": "dicts/dict-ja-fr-v1.db",
+   "bytes": 4583424,
+   "sha256": "630da31bb03428b091a9bff62cc0d51aaf23e1d5fa7a391407ce813d889bcab7",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ja",
+   "gloss": "de",
+   "label": "日本語 → Deutsch",
+   "path": "dicts/dict-ja-de-v1.db",
+   "bytes": 4689920,
+   "sha256": "a89cc3fec95172cc0051fdc598b510e54d226700e471e9c43ef345f62ffc8892",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ja",
+   "gloss": "es",
+   "label": "日本語 → Español",
+   "path": "dicts/dict-ja-es-v1.db",
+   "bytes": 4640768,
+   "sha256": "42150d1041bc05f3d5b2a9dcb405759443450bc6e39f97e8873f581ee12643a0",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ja",
+   "gloss": "ru",
+   "label": "日本語 → Русский",
+   "path": "dicts/dict-ja-ru-v1.db",
+   "bytes": 5386240,
+   "sha256": "ca20dd2c4c84ef2560bacd306f633d3675c7941f26912ea01f00bb8ceb5b30a4",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ja",
+   "gloss": "it",
+   "label": "日本語 → Italiano",
+   "path": "dicts/dict-ja-it-v1.db",
+   "bytes": 4587520,
+   "sha256": "28ea7db4ea59baf21fd421f8a08e127b4334e41fa6d3659d75ce80346b6fb745",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ja",
+   "gloss": "pt",
+   "label": "日本語 → Português",
+   "path": "dicts/dict-ja-pt-v1.db",
+   "bytes": 4575232,
+   "sha256": "d8bb6df6f111d5cefa460269dc2130345e01522153096617e31170fbbeffffd5",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ja",
+   "gloss": "ar",
+   "label": "日本語 → العربية",
+   "path": "dicts/dict-ja-ar-v1.db",
+   "bytes": 4972544,
+   "sha256": "8c4792bfadc39a0d2e918aa0377691f9dc1e9c63cc07e6e3906a90be08a0bd08",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ja",
+   "gloss": "vi",
+   "label": "日本語 → Tiếng Việt",
+   "path": "dicts/dict-ja-vi-v1.db",
+   "bytes": 4595712,
+   "sha256": "ccf852eb9dd32d4023dc06eaf7ad203b12aaee2430d2eccf7b975a50583c55b5",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ja",
+   "gloss": "tr",
+   "label": "日本語 → Türkçe",
+   "path": "dicts/dict-ja-tr-v1.db",
+   "bytes": 4534272,
+   "sha256": "3db8031304c77c9b3b4034775956e70f6737b689b222478957ad7a75598c3649",
+   "version": 1,
+   "entries": 50775
+  },
+  {
+   "lang": "ko",
+   "gloss": "zh",
+   "label": "한국어 → 中文",
+   "path": "dicts/dict-ko-zh-v1.db",
+   "bytes": 4489216,
+   "sha256": "b7fafadfc1c9ed8e54b3a6e842c4843e66a149d5829eb8cdc4832e9581081a6c",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "ko",
+   "gloss": "en",
+   "label": "한국어 → English",
+   "path": "dicts/dict-ko-en-v1.db",
+   "bytes": 4481024,
+   "sha256": "cfee5e2203130f43a815ee12ca70c16816478dff62a2c4ab32a3a9fa34bdb064",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "ko",
+   "gloss": "ja",
+   "label": "한국어 → 日本語",
+   "path": "dicts/dict-ko-ja-v1.db",
+   "bytes": 4489216,
+   "sha256": "482169a5da4818afec2293f62d7218ebe733a89c8a2fa40b56df848d1c19d34a",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "ko",
+   "gloss": "ko",
+   "label": "한국어 → 한국어",
+   "path": "dicts/dict-ko-ko-v1.db",
+   "bytes": 4427776,
+   "sha256": "852c24fe9ded231c65f24b164b3f59dca5b719cd657494eb7b285f23ad745ecf",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "ko",
+   "gloss": "fr",
+   "label": "한국어 → Français",
+   "path": "dicts/dict-ko-fr-v1.db",
+   "bytes": 4476928,
+   "sha256": "518473975dd2dfbc94c314867c96ec1aee8619d59abfdc4447a57492c462ee44",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "ko",
+   "gloss": "de",
+   "label": "한국어 → Deutsch",
+   "path": "dicts/dict-ko-de-v1.db",
+   "bytes": 4526080,
+   "sha256": "c1c7eb9916484a5be5e4ee510d0f15847c25b02883a7a961f0267b37eb05d5f5",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "ko",
+   "gloss": "es",
+   "label": "한국어 → Español",
+   "path": "dicts/dict-ko-es-v1.db",
+   "bytes": 4489216,
+   "sha256": "8a9f7ba844fcae0ac6344cc4d815a366a6b3491d02151f8888fd0415d82ed535",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "ko",
+   "gloss": "ru",
+   "label": "한국어 → Русский",
+   "path": "dicts/dict-ko-ru-v1.db",
+   "bytes": 4939776,
+   "sha256": "165958b57377525faf002474ef2a60caaf86d544fa6cdcc0f3780b0b56320d6b",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "ko",
+   "gloss": "it",
+   "label": "한국어 → Italiano",
+   "path": "dicts/dict-ko-it-v1.db",
+   "bytes": 4456448,
+   "sha256": "f9d54cea8777b480601657aed1564e6e2f9ec81f433abe35295e12598ae05b1e",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "ko",
+   "gloss": "pt",
+   "label": "한국어 → Português",
+   "path": "dicts/dict-ko-pt-v1.db",
+   "bytes": 4493312,
+   "sha256": "77d7511edf9817361a745b4e1cd1e4dfe8001f43228d5ee5beffb1eae6dfff94",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "ko",
+   "gloss": "ar",
+   "label": "한국어 → العربية",
+   "path": "dicts/dict-ko-ar-v1.db",
+   "bytes": 4710400,
+   "sha256": "fc52ff65944306f4290c4df9df0e56d9177447c81403fd72f2c0414d03049269",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "ko",
+   "gloss": "vi",
+   "label": "한국어 → Tiếng Việt",
+   "path": "dicts/dict-ko-vi-v1.db",
+   "bytes": 4493312,
+   "sha256": "a80acd136ea53286b95d16242fec369a970cd63a377477a73b3ffda081c2b2e0",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "ko",
+   "gloss": "tr",
+   "label": "한국어 → Türkçe",
+   "path": "dicts/dict-ko-tr-v1.db",
+   "bytes": 4444160,
+   "sha256": "64aa8f45ed7ff3860635125e1d810a237985724999ef40cfcd3f7a18ae3bd58b",
+   "version": 1,
+   "entries": 34568
+  },
+  {
+   "lang": "fr",
+   "gloss": "zh",
+   "label": "Français → 中文",
+   "path": "dicts/dict-fr-zh-v1.db",
+   "bytes": 7950336,
+   "sha256": "325f49438b2525ba3dabf783d05ad4b5f3b100a6b9c96eec6c565ec5238a55b9",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "fr",
+   "gloss": "en",
+   "label": "Français → English",
+   "path": "dicts/dict-fr-en-v1.db",
+   "bytes": 7811072,
+   "sha256": "1c3a996270de656b45fc54cd1d77ce366fb0fb1b3bbc445eacad88a41bba3382",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "fr",
+   "gloss": "ja",
+   "label": "Français → 日本語",
+   "path": "dicts/dict-fr-ja-v1.db",
+   "bytes": 7852032,
+   "sha256": "4449cd6599d6d97dbeb1afdef905f103ccf97d2e95bc64a61c403e0c0ac16d51",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "fr",
+   "gloss": "ko",
+   "label": "Français → 한국어",
+   "path": "dicts/dict-fr-ko-v1.db",
+   "bytes": 7831552,
+   "sha256": "754906f2c4316dbe8e0065f04689c1ab43a03a1ca67b335014175c5a7b9a211d",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "fr",
+   "gloss": "fr",
+   "label": "Français → Français",
+   "path": "dicts/dict-fr-fr-v1.db",
+   "bytes": 7823360,
+   "sha256": "bb5881f1bb677a19ba736314500d0845396369dcdc2be4c167c8391cddd7a3c3",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "fr",
+   "gloss": "de",
+   "label": "Français → Deutsch",
+   "path": "dicts/dict-fr-de-v1.db",
+   "bytes": 7921664,
+   "sha256": "a975b7938023c184b82d6f65a624835d86eb00f55c07b156cccccdd1c5a503b2",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "fr",
+   "gloss": "es",
+   "label": "Français → Español",
+   "path": "dicts/dict-fr-es-v1.db",
+   "bytes": 7852032,
+   "sha256": "102305dab4caa2f9c74c88de2e1f005d79b5f1090b949ae70d766f8cf032f137",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "fr",
+   "gloss": "ru",
+   "label": "Français → Русский",
+   "path": "dicts/dict-fr-ru-v1.db",
+   "bytes": 8601600,
+   "sha256": "073db95994d8c753d189888448c168d3f0826de5e8512e93bce33b5fa5c12087",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "fr",
+   "gloss": "it",
+   "label": "Français → Italiano",
+   "path": "dicts/dict-fr-it-v1.db",
+   "bytes": 7794688,
+   "sha256": "9739dc66dc23db167f6ef8adc7616956b5ab8b66a29c60acb99da64aa547e9ad",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "fr",
+   "gloss": "pt",
+   "label": "Français → Português",
+   "path": "dicts/dict-fr-pt-v1.db",
+   "bytes": 7798784,
+   "sha256": "d450eeed3bd83eb7160e2433f70dae432bb4198566c9127c0a56e61f9307c43f",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "fr",
+   "gloss": "ar",
+   "label": "Français → العربية",
+   "path": "dicts/dict-fr-ar-v1.db",
+   "bytes": 8093696,
+   "sha256": "dc7e937d6b9bae2cc5ea26c87eee4f217e0639e80d730899515ccec637739545",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "fr",
+   "gloss": "vi",
+   "label": "Français → Tiếng Việt",
+   "path": "dicts/dict-fr-vi-v1.db",
+   "bytes": 7852032,
+   "sha256": "42bb306a7b4b79e0e047acebfc2e89eceeab4c78f3282ef3f8d75833d988e9d6",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "fr",
+   "gloss": "tr",
+   "label": "Français → Türkçe",
+   "path": "dicts/dict-fr-tr-v1.db",
+   "bytes": 7798784,
+   "sha256": "de3eb5b77b27310f6bf16dfdc9367e4046a24e7234012643209ae96ee8634968",
+   "version": 1,
+   "entries": 74025
+  },
+  {
+   "lang": "de",
+   "gloss": "zh",
+   "label": "Deutsch → 中文",
+   "path": "dicts/dict-de-zh-v1.db",
+   "bytes": 14135296,
+   "sha256": "eee39320469da372812cbb3fd2a65c9b9d7c700fecbd118b6962b8cfe4f901dc",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "de",
+   "gloss": "en",
+   "label": "Deutsch → English",
+   "path": "dicts/dict-de-en-v1.db",
+   "bytes": 14200832,
+   "sha256": "3af6bd92a7fe3a51f4d72e6e6be85288d36071c4ad9fb202ece0a6be927c4794",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "de",
+   "gloss": "ja",
+   "label": "Deutsch → 日本語",
+   "path": "dicts/dict-de-ja-v1.db",
+   "bytes": 14209024,
+   "sha256": "351b0413cbb1e37261324457d080b9374b9821d7772b91824bdcf9f074ecfcde",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "de",
+   "gloss": "ko",
+   "label": "Deutsch → 한국어",
+   "path": "dicts/dict-de-ko-v1.db",
+   "bytes": 14065664,
+   "sha256": "961ad460840dcf85017b85643682fbe7c0a99a4b441e75159825d5738c143891",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "de",
+   "gloss": "fr",
+   "label": "Deutsch → Français",
+   "path": "dicts/dict-de-fr-v1.db",
+   "bytes": 14049280,
+   "sha256": "94de1eaec5251fe0579d7fb8fc2776cefa14ea5b946312dacfdc36027cc6302a",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "de",
+   "gloss": "de",
+   "label": "Deutsch → Deutsch",
+   "path": "dicts/dict-de-de-v1.db",
+   "bytes": 14200832,
+   "sha256": "0e6ecd9b446930b28fea44f1879508237a32ffef973db80bf5d20e00f53709c9",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "de",
+   "gloss": "es",
+   "label": "Deutsch → Español",
+   "path": "dicts/dict-de-es-v1.db",
+   "bytes": 14143488,
+   "sha256": "6476e3c9e4217cea6ef414ccdf8968ad004d15f7d8fb0142481bb322ddfc0c3a",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "de",
+   "gloss": "ru",
+   "label": "Deutsch → Русский",
+   "path": "dicts/dict-de-ru-v1.db",
+   "bytes": 15249408,
+   "sha256": "c20c6674945f95a9b31863a6e8e3d378e04e59343be8e7931a12312a979e8e38",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "de",
+   "gloss": "it",
+   "label": "Deutsch → Italiano",
+   "path": "dicts/dict-de-it-v1.db",
+   "bytes": 14082048,
+   "sha256": "397099036de5675e13a115456dac786332f09934da18ff5aeae1f1ea6ca3efab",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "de",
+   "gloss": "pt",
+   "label": "Deutsch → Português",
+   "path": "dicts/dict-de-pt-v1.db",
+   "bytes": 14045184,
+   "sha256": "f4734e6cf7836bd97ea7b761a4c221590ebff0b58ae2fcf134b250015d72f49b",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "de",
+   "gloss": "ar",
+   "label": "Deutsch → العربية",
+   "path": "dicts/dict-de-ar-v1.db",
+   "bytes": 14508032,
+   "sha256": "f28aac0c7f9287c31f368ee5ed4b45c629c97c6d475246e8cc374fb4a6475f1b",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "de",
+   "gloss": "vi",
+   "label": "Deutsch → Tiếng Việt",
+   "path": "dicts/dict-de-vi-v1.db",
+   "bytes": 14180352,
+   "sha256": "53fa5369dd0293b6490bfb6137d5016d16ff2bdc2bbab33e168b0b38296136f7",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "de",
+   "gloss": "tr",
+   "label": "Deutsch → Türkçe",
+   "path": "dicts/dict-de-tr-v1.db",
+   "bytes": 14082048,
+   "sha256": "f508107b50ebaee17e0818e0b424ab6014ed20090d46faef28f7989dac229bb6",
+   "version": 1,
+   "entries": 84444
+  },
+  {
+   "lang": "es",
+   "gloss": "zh",
+   "label": "Español → 中文",
+   "path": "dicts/dict-es-zh-v1.db",
+   "bytes": 9961472,
+   "sha256": "eee5934da36ac71c2db2a49cf595c57cbac4130df8d231d54c2ee0471fb42fbb",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "es",
+   "gloss": "en",
+   "label": "Español → English",
+   "path": "dicts/dict-es-en-v1.db",
+   "bytes": 9744384,
+   "sha256": "9d1455d947304363c49838a86caa4c6345743ade85c26c1604973fe177c1b053",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "es",
+   "gloss": "ja",
+   "label": "Español → 日本語",
+   "path": "dicts/dict-es-ja-v1.db",
+   "bytes": 9863168,
+   "sha256": "b2793f264ef3d20b548ca00e0500e1298abaf781f62144e403879abc03d7c2d5",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "es",
+   "gloss": "ko",
+   "label": "Español → 한국어",
+   "path": "dicts/dict-es-ko-v1.db",
+   "bytes": 9744384,
+   "sha256": "d91c3add2bb4d11fa67f16f3b42bed6604101d06349b2231eac852f002757150",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "es",
+   "gloss": "fr",
+   "label": "Español → Français",
+   "path": "dicts/dict-es-fr-v1.db",
+   "bytes": 9805824,
+   "sha256": "4c0c5247dcd1d5d48b8498115625e4e6ef808b1617ecf02d7e1a233a553fb62f",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "es",
+   "gloss": "de",
+   "label": "Español → Deutsch",
+   "path": "dicts/dict-es-de-v1.db",
+   "bytes": 9969664,
+   "sha256": "57e07ae0087b920135343ddb8d923f0a046217aea514175914597a042819ea5d",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "es",
+   "gloss": "es",
+   "label": "Español → Español",
+   "path": "dicts/dict-es-es-v1.db",
+   "bytes": 9904128,
+   "sha256": "c792e940a8844164407d54548f82d960bdf0b3e53a1327d37bf3377183113a08",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "es",
+   "gloss": "ru",
+   "label": "Español → Русский",
+   "path": "dicts/dict-es-ru-v1.db",
+   "bytes": 10870784,
+   "sha256": "76fadc6379c7c3392dcb7cdf06ebe483ed9ee99ca6f46692b36c0364c38a3fca",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "es",
+   "gloss": "it",
+   "label": "Español → Italiano",
+   "path": "dicts/dict-es-it-v1.db",
+   "bytes": 9785344,
+   "sha256": "02c27dd7779f269aaca53d634a76d9b1fe464c0cd0c15c30252fb016ac14f922",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "es",
+   "gloss": "pt",
+   "label": "Español → Português",
+   "path": "dicts/dict-es-pt-v1.db",
+   "bytes": 9805824,
+   "sha256": "8a8d06ff3e6d57989e9f8d8127cdc1e13637e4b48866092a207e8b53b45b3fa9",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "es",
+   "gloss": "ar",
+   "label": "Español → العربية",
+   "path": "dicts/dict-es-ar-v1.db",
+   "bytes": 10149888,
+   "sha256": "88185e95703b1b21355710423048e5805576975ae0c4eb48d776ed4f16b25267",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "es",
+   "gloss": "vi",
+   "label": "Español → Tiếng Việt",
+   "path": "dicts/dict-es-vi-v1.db",
+   "bytes": 9838592,
+   "sha256": "b2df04030141cde8016b9bca56de452df43f310fa27fa2a7e0bbaa05c9786766",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "es",
+   "gloss": "tr",
+   "label": "Español → Türkçe",
+   "path": "dicts/dict-es-tr-v1.db",
+   "bytes": 9699328,
+   "sha256": "eafb79e2b30934164ff30317a775a088230b04813f07b0493faecb24d627c6c7",
+   "version": 1,
+   "entries": 88987
+  },
+  {
+   "lang": "ru",
+   "gloss": "zh",
+   "label": "Русский → 中文",
+   "path": "dicts/dict-ru-zh-v1.db",
+   "bytes": 12824576,
+   "sha256": "3bd2c465b7a15ed7e88bfbe754832f001185421f06dd0037db5b455b314ce170",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "ru",
+   "gloss": "en",
+   "label": "Русский → English",
+   "path": "dicts/dict-ru-en-v1.db",
+   "bytes": 12910592,
+   "sha256": "c7a5a3625dc4dd621a6d7fee12c8316730429db048dbdc40eb3b17316dc13f86",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "ru",
+   "gloss": "ja",
+   "label": "Русский → 日本語",
+   "path": "dicts/dict-ru-ja-v1.db",
+   "bytes": 12865536,
+   "sha256": "b2135a56feccea8891dc1c8fda43439b7525ba536520302e43f4ab0e0b4172be",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "ru",
+   "gloss": "ko",
+   "label": "Русский → 한국어",
+   "path": "dicts/dict-ru-ko-v1.db",
+   "bytes": 12812288,
+   "sha256": "fa926ca80e077ed1ef775ff6e3df3ce9ecdae3c48bb11f4f35a0c1bd6c03ab19",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "ru",
+   "gloss": "fr",
+   "label": "Русский → Français",
+   "path": "dicts/dict-ru-fr-v1.db",
+   "bytes": 12763136,
+   "sha256": "25fbac836fefc5ca5736cdf32921dae9f5965251d36b64e0db133b96bf5ace73",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "ru",
+   "gloss": "de",
+   "label": "Русский → Deutsch",
+   "path": "dicts/dict-ru-de-v1.db",
+   "bytes": 12890112,
+   "sha256": "139537b074c8bb4b05c38fb2b546992175641972c2bce20e977937647c9bb293",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "ru",
+   "gloss": "es",
+   "label": "Русский → Español",
+   "path": "dicts/dict-ru-es-v1.db",
+   "bytes": 12820480,
+   "sha256": "f458f2c9f5809b222a368ffd53dedc8b20b6ec123556509f153de13f325edf73",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "ru",
+   "gloss": "ru",
+   "label": "Русский → Русский",
+   "path": "dicts/dict-ru-ru-v1.db",
+   "bytes": 13619200,
+   "sha256": "166a374d8ae5e9364220ac2cfa0a96adef685e48d05cad14cdd8bb18d79d1704",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "ru",
+   "gloss": "it",
+   "label": "Русский → Italiano",
+   "path": "dicts/dict-ru-it-v1.db",
+   "bytes": 12791808,
+   "sha256": "3e22010fc9af1353f1117c0524eb8f55da801a74a361e35f91a4b59a4c41c3c9",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "ru",
+   "gloss": "pt",
+   "label": "Русский → Português",
+   "path": "dicts/dict-ru-pt-v1.db",
+   "bytes": 12726272,
+   "sha256": "0fbbf659c94e194a5b018138ff35c8d9c68c4f07542997d538f119b5cf9c87ec",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "ru",
+   "gloss": "ar",
+   "label": "Русский → العربية",
+   "path": "dicts/dict-ru-ar-v1.db",
+   "bytes": 13152256,
+   "sha256": "bdb5f5137ac187350fc34da5b4ea61ad884b75152ee4e6de9ccc871e5ba22f3a",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "ru",
+   "gloss": "vi",
+   "label": "Русский → Tiếng Việt",
+   "path": "dicts/dict-ru-vi-v1.db",
+   "bytes": 12840960,
+   "sha256": "b58afb655b4b434e06162cc2a5b73812187acedea437fd07589bc1ff5bdb54fa",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "ru",
+   "gloss": "tr",
+   "label": "Русский → Türkçe",
+   "path": "dicts/dict-ru-tr-v1.db",
+   "bytes": 12783616,
+   "sha256": "6aeb26344beb9882dc098359469f48a39442b210f7cec030c59126d072837514",
+   "version": 1,
+   "entries": 52771
+  },
+  {
+   "lang": "it",
+   "gloss": "zh",
+   "label": "Italiano → 中文",
+   "path": "dicts/dict-it-zh-v1.db",
+   "bytes": 11915264,
+   "sha256": "70b6e36a4ff73b15200ed960d6cac6a11c28e0fc59a42e97b9878a461c0e1159",
+   "version": 1,
+   "entries": 120000
+  },
+  {
+   "lang": "it",
+   "gloss": "en",
+   "label": "Italiano → English",
+   "path": "dicts/dict-it-en-v1.db",
+   "bytes": 11702272,
+   "sha256": "2a3915c4d6e17c9927e406ac1cf17b5eb4f318238ca8df5203889eb4614e4008",
+   "version": 1,
+   "entries": 120000
+  },
+  {
+   "lang": "it",
+   "gloss": "ja",
+   "label": "Italiano → 日本語",
+   "path": "dicts/dict-it-ja-v1.db",
+   "bytes": 11780096,
+   "sha256": "f123a98a89586e66f887dccc1e348046e6e2f17a86f30b9b76dc592ef8d541c4",
+   "version": 1,
+   "entries": 120000
+  },
+  {
+   "lang": "it",
+   "gloss": "ko",
+   "label": "Italiano → 한국어",
+   "path": "dicts/dict-it-ko-v1.db",
+   "bytes": 11669504,
+   "sha256": "db21289587515c93c3ff77a35a616d1ae71771363cfb4e06d316db0f00faccf4",
+   "version": 1,
+   "entries": 120000
+  },
+  {
+   "lang": "it",
+   "gloss": "fr",
+   "label": "Italiano → Français",
+   "path": "dicts/dict-it-fr-v1.db",
+   "bytes": 11735040,
+   "sha256": "696630ecbc30241ef53d4495f5f74df1a01f59c640d3b88a5b6edebef3f90560",
+   "version": 1,
+   "entries": 120000
+  },
+  {
+   "lang": "it",
+   "gloss": "de",
+   "label": "Italiano → Deutsch",
+   "path": "dicts/dict-it-de-v1.db",
+   "bytes": 11911168,
+   "sha256": "214a7c586a767a540892909bdf4cbb1251f7776bf7dbea094ff22da877b6d9cc",
+   "version": 1,
+   "entries": 120000
+  },
+  {
+   "lang": "it",
+   "gloss": "es",
+   "label": "Italiano → Español",
+   "path": "dicts/dict-it-es-v1.db",
+   "bytes": 11800576,
+   "sha256": "ecdc351fa7507e1632728092aabebb60ab3161a9a412a15dc06faaf1fefca3a9",
+   "version": 1,
+   "entries": 120000
+  },
+  {
+   "lang": "it",
+   "gloss": "ru",
+   "label": "Italiano → Русский",
+   "path": "dicts/dict-it-ru-v1.db",
+   "bytes": 12673024,
+   "sha256": "8c73bd20722b73fe6b7f10756c69c3fba530cb98915951660e339765a61a7a86",
+   "version": 1,
+   "entries": 120000
+  },
+  {
+   "lang": "it",
+   "gloss": "it",
+   "label": "Italiano → Italiano",
+   "path": "dicts/dict-it-it-v1.db",
+   "bytes": 11706368,
+   "sha256": "e26faa5a61bec774b6aa372f248625d4fbeb4a750073fc5b9e45c3037b74b6cb",
+   "version": 1,
+   "entries": 120000
+  },
+  {
+   "lang": "it",
+   "gloss": "pt",
+   "label": "Italiano → Português",
+   "path": "dicts/dict-it-pt-v1.db",
+   "bytes": 11726848,
+   "sha256": "8bbb8964ff9ff3a02b08e7762a07d84504b788bc352d8b9605130d2f1686fc74",
+   "version": 1,
+   "entries": 120000
+  },
+  {
+   "lang": "it",
+   "gloss": "ar",
+   "label": "Italiano → العربية",
+   "path": "dicts/dict-it-ar-v1.db",
+   "bytes": 12046336,
+   "sha256": "a76e5b859f8119e813a8e1aa08cdcaa9eba74a839b45b3db59c0d8c2e8a4b665",
+   "version": 1,
+   "entries": 120000
+  },
+  {
+   "lang": "it",
+   "gloss": "vi",
+   "label": "Italiano → Tiếng Việt",
+   "path": "dicts/dict-it-vi-v1.db",
+   "bytes": 11739136,
+   "sha256": "1eec8a500a5ae630eba1f40169547cee29027e189714b883fe408eddf25756a9",
+   "version": 1,
+   "entries": 120000
+  },
+  {
+   "lang": "it",
+   "gloss": "tr",
+   "label": "Italiano → Türkçe",
+   "path": "dicts/dict-it-tr-v1.db",
+   "bytes": 11689984,
+   "sha256": "40fc2a8d0f6e35134e16406d325a1bafdd756181dbafcd72735bd8a8cd42d583",
+   "version": 1,
+   "entries": 120000
+  }
+ ]
 }
