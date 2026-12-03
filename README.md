@@ -9,6 +9,21 @@ meta.json              # 展示字段（语言、分类、排序、来源、许�
 books/<id>.json        # 词书本体
 ```
 
+## 词典包 `dicts/`（v20，104 个）
+
+查词用的 SQLite 词库，按「学习语言 × 释义语言」一个文件：
+
+```
+dicts/catalog.json              # {"schema":2,"packs":[{lang,gloss,label,path,bytes,sha256,version,entries}]}
+dicts/dict-<l2>-<gloss>-v1.db   # 例：dicts/dict-ja-zh-v1.db = 日语词条 + 中文释义
+```
+
+- 学习语言 8 种：`en` `ja` `ko` `fr` `de` `es` `ru` `it`
+- 释义语言 13 种：`zh` `en` `ja` `ko` `fr` `de` `es` `ru` `it` `pt` `ar` `vi` `tr`
+- 表结构：`entry(term, lang, gloss, pos, phonetic, freq)` + `form(form, term)`；
+  `lang` 是释义语言，没有对应译词的行回落成 `lang='en'` 的英文释义
+- 包内 `meta` 记录 `schema/l2/gloss/entries/source`，App 侧用它校验语言对
+
 ## 当前内容
 
 60 本书，共 **201,230** 词，合计 19.0 MB，分三类：

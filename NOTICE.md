@@ -49,14 +49,31 @@
 其余基于 TUFS 的书仍是 CC BY 4.0。两种许可并存，请勿把 `ja-jlpt` 的数据混入
 以 CC BY 4.0 声明的数据集。
 
-## 4. 使用与再分发
+## 4. 词典包 `dicts/`（v20，104 个）
 
-- 你可以自由复制、修改、再分发本仓库的词书数据，**前提是保留本 NOTICE、注明来源为
+`dicts/*.db` 是查词用的 SQLite 词库，按「学习语言 × 释义语言」拆分，来源与词书不同：
+
+- **词头（学习语言的词表）**
+  - `en`：ECDICT（https://github.com/skywind3000/ECDICT）**MIT 许可**，并与 App 内置词书交叉
+  - `ja`：JMdict（https://www.edrdg.org/jmdict/）**CC BY-SA 4.0**，经 App 内置 `dict-ja` 词表转换
+  - `ko` `fr` `de` `es` `ru` `it`：kaikki.org 的 English Wiktionary 抽取
+    （https://kaikki.org/dictionary/）**CC BY-SA 3.0**
+- **释义（译词）**
+  - `zh`：优先取 ECDICT 的中文释义（经词头对应的英文 lemma 反查），缺失时用下面的维基译词
+  - 其余 12 种：English Wiktionary 词条 Translations 段中对应语种的译词
+    （CC BY-SA 3.0 / GFDL 双许可）
+- **加工方式**：先用英文释义把词头对齐到英文 lemma（按词性、义项筛选），再取该 lemma 在目标
+  语种的译词，最多 3 个、`；` 连接；没有译词的行保留英文释义（`lang='en'`）。全部为数据加工，
+  没有机器翻译。
+- 因为含维基词典衍生内容，**`dicts/` 下的数据同样以 CC BY-SA 3.0 分发**；App 代码闭源，
+  但这些数据包是独立文件，可单独复制、修改、再分发。
+
+## 5. 使用与再分发- 你可以自由复制、修改、再分发本仓库的词书数据，**前提是保留本 NOTICE、注明来源为
   TUFS Basic Vocabulary Wordnets 并链接 CC BY 4.0 许可**。
 - 若你基于本仓库数据制作衍生数据集，需以 CC BY 4.0 分发该衍生数据。
 - 本仓库不包含任何 GPL 系词表（FreeDict / qwerty-learner 等均未使用）。
 
-## 5. 已知限制
+## 6. 已知限制
 
 - 每个语种仅约 350–410 词：TUFS 只覆盖「基础核心词汇」，且其中约 60–90% 的 synset 能在
   中文词网里找到对应词；未命中的条目不生成。
