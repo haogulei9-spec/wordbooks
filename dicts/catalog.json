@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "lang": "en",
+      "label": "English",
+      "path": "dicts/dict-en-v1.db",
+      "bytes": 10125312,
+      "sha256": "ba51196dc7eff2d8751b2b5076ed016319abeafc0f666da38f0b20996d37a799",
+      "version": 1,
+      "entries": 104706
+    },
+    {
+      "lang": "ja",
+      "label": "日本語",
+      "path": "dicts/dict-ja-v1.db",
+      "bytes": 4423680,
+      "sha256": "387cbafaf97852cdbf1f1991f2264c229604ffc40ce4fdc02262e326bc9d5af1",
+      "version": 1,
+      "entries": 50775
+    }
+  ]
+}
